@@ -17,7 +17,7 @@ anyhow = "1"
 axum = { version = "0.8", default-features = false, optional = true }
 base64 = "0.23"
 blake2b_simd = "1"
-bls-signatures = "0.15"
+bls-signatures = "0.16"
 cid = "0.11"
 console_error_panic_hook = { version = "0.1" }
 console_log = "1"
