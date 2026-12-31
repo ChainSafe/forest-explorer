@@ -48,8 +48,8 @@ url = { version = "2" }
 uuid = { version = "1", features = ["v4", "js"] }
 wasm-bindgen = "0.2"
 # worker-macros must match worker, and the worker-build version used in CI must support this version.
-worker = { version = "=0.9.0", features = ['http', 'axum'], optional = true }
-worker-macros = { version = "=0.9.0", features = ['http'], optional = true }
+worker = { version = "=0.10.0", features = ['http', 'axum'], optional = true }
+worker-macros = { version = "=0.10.0", features = ['http'], optional = true }
 
 [package.metadata.cargo-shear]
 # Used only through `worker`'s re-exports; declared directly to pin it to `worker`'s version.
